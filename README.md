@@ -13,6 +13,12 @@ results to identify revenue opportunities and implement reviewable improvements.
 The public catalog contains tool definitions. MCP requests require authentication
 and enforce access to your own projects and connected accounts.
 
+## Try it on Glama
+
+[![mimeticinc/mim-cli MCP server](https://glama.ai/mcp/servers/mimeticinc/mim-cli/badges/card.svg)](https://glama.ai/mcp/servers/mimeticinc/mim-cli)
+
+On [Glama](https://glama.ai/mcp/servers/mimeticinc/mim-cli) you can browse the server's tools, see its quality score, and try it in the [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything.
+
 ## Set up (recommended)
 
 One command, no global install:
