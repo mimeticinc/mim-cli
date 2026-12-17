@@ -413,3 +413,7 @@ or results.
 
 The local `mim-mcp` stdio relay still works and `mim setup --local` still
 writes it, but it no longer receives updates. Move to the hosted server above.
+
+## Also by Mimetic
+
+- [Confs.ai](https://confs.ai/events/ai) — curated calendar of AI, tech, founder, and conference side events across 35 cities (also available via [MCP](https://confs.ai/agents)).
